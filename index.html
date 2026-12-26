@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#050508" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23050508'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23ffffff'/%3E%3C/svg%3E" />
+    <title>Sri Kumar M — Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio of Sri Kumar M — Remote/Freelance Web Developer, BCA 2nd year student, and Founder of JOJO Digital in Hosur."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="particles.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body class="intro-active">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header id="site-header" class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home" aria-label="Sri Kumar M home">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>SK</span>
+        </a>
+
+        <button
+          id="menu-toggle"
+          class="menu-toggle pill-btn pill-btn--sm"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="menu-text">Menu</span>
+        </button>
+
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- HOME / CINEMATIC INTRO HERO -->
+      <section id="home" class="hero" aria-label="Introduction">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="hero-vignette" aria-hidden="true"></div>
+        <canvas id="particle-canvas" class="particle-canvas" aria-hidden="true"></canvas>
+
+        <!-- 0-2s exclamation mark stage -->
+        <div id="bang-stage" class="bang-stage" aria-hidden="true">
+          <span id="bang-bar" class="bang-bar"></span>
+          <span id="bang-dot" class="bang-dot"></span>
+        </div>
+
+        <!-- 2-7.5s 3D title stage -->
+        <div id="intro-stage" class="intro-stage">
+          <h1 id="hero-title" class="hero-title" aria-label="Sri Kumar Portfolio">
+            <span class="title-line" id="title-line" aria-hidden="true"></span>
+          </h1>
+          <div id="hero-meta" class="hero-meta">
+            <p class="hero-name">Sri Kumar M</p>
+            <p class="hero-role">
+              Web Developer (Remote / Freelance) &middot; BCA 2nd Year &middot; Founder, JOJO Digital &middot; Hosur
+            </p>
+            <div class="hero-actions">
+              <a class="pill-btn pill-btn--primary" href="#contact">Contact</a>
+              <a class="pill-btn" href="#projects">Projects</a>
+            </div>
+          </div>
+        </div>
+
+        <button id="skip-intro" class="skip-intro pill-btn pill-btn--sm" type="button">
+          Skip
+        </button>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="section" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <p class="eyebrow">About</p>
+            <h2 id="about-heading" class="gradient-heading">Building with clarity</h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-copy" data-reveal>
+              <p>
+                I am <strong>Sri Kumar M</strong>, a remote and freelance web developer based in
+                Hosur, currently in my 2nd year of BCA and leading <strong>JOJO Digital</strong>.
+              </p>
+              <p>
+                I focus on fast, mobile-first websites, practical AI development, structured prompt
+                engineering, clean video editing, and ready-to-edit Canva assets &mdash; built
+                simply with direct communication and clean handovers.
+              </p>
+              <div class="cta-group">
+                <a class="pill-btn pill-btn--primary" href="#contact">Contact</a>
+                <a class="pill-btn" href="https://github.com/srikumar-jojo-dev" target="_blank" rel="noopener noreferrer">
+                  GitHub
+                </a>
+              </div>
+            </div>
+
+            <dl class="facts-list" data-reveal style="--reveal-delay: 80ms">
+              <div class="fact-item">
+                <dt>Role</dt>
+                <dd>Web Developer (Remote / Freelance)</dd>
+              </div>
+              <div class="fact-item">
+                <dt>Education</dt>
+                <dd>BCA, 2nd Year</dd>
+              </div>
+              <div class="fact-item">
+                <dt>Studio</dt>
+                <dd>Founder of JOJO Digital</dd>
+              </div>
+              <div class="fact-item">
+                <dt>Location</dt>
+                <dd>Hosur, Tamil Nadu</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section id="services" class="section" aria-labelledby="services-heading">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <p class="eyebrow">Services</p>
+            <h2 id="services-heading" class="gradient-heading">What I offer</h2>
+            <p class="section-intro">
+              Select any service to jump to Contact with it preselected.
+            </p>
+          </div>
+
+          <div class="cards-grid cards-grid--services">
+            <article class="glass-card" data-reveal style="--reveal-delay: 0ms">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="3" y="4" width="18" height="14" rx="2"></rect>
+                  <path d="M8 20h8M12 18v2M7 9h10M7 13h6"></path>
+                </svg>
+              </div>
+              <h3>Web design</h3>
+              <p>Mobile-first websites, landing pages, and portfolios built for speed and accessibility.</p>
+              <a class="pill-btn pill-btn--card" href="#contact" data-select-service="Web design">
+                Select Web design
+              </a>
+            </article>
+
+            <article class="glass-card" data-reveal style="--reveal-delay: 60ms">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="6" y="6" width="12" height="12" rx="2"></rect>
+                  <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"></path>
+                </svg>
+              </div>
+              <h3>AI development</h3>
+              <p>Focused AI workflows, document tools, and lightweight apps built around real tasks.</p>
+              <a class="pill-btn pill-btn--card" href="#contact" data-select-service="AI development">
+                Select AI development
+              </a>
+            </article>
+
+            <article class="glass-card" data-reveal style="--reveal-delay: 120ms">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H9l-5 4V6Z"></path>
+                  <path d="M8 9h8M8 12h5"></path>
+                </svg>
+              </div>
+              <h3>Prompt engineering</h3>
+              <p>Structured prompts, reusable templates, and practical checks for consistent outputs.</p>
+              <a class="pill-btn pill-btn--card" href="#contact" data-select-service="Prompt engineering">
+                Select Prompt engineering
+              </a>
+            </article>
+
+            <article class="glass-card glass-card--wide" data-reveal style="--reveal-delay: 0ms">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="3" y="6" width="13" height="12" rx="2"></rect>
+                  <path d="m16 10 5-3v10l-5-3v-4Z"></path>
+                </svg>
+              </div>
+              <h3>Video editing</h3>
+              <p>Clean cuts, readable captions, pacing, and Reel or YouTube-ready exports.</p>
+              <a class="pill-btn pill-btn--card" href="#contact" data-select-service="Video editing">
+                Select Video editing
+              </a>
+            </article>
+
+            <article class="glass-card glass-card--wide" data-reveal style="--reveal-delay: 60ms">
+              <div class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="3" y="3" width="8" height="8" rx="1.5"></rect>
+                  <rect x="13" y="3" width="8" height="8" rx="1.5"></rect>
+                  <rect x="3" y="13" width="8" height="8" rx="1.5"></rect>
+                  <circle cx="17" cy="17" r="4"></circle>
+                </svg>
+              </div>
+              <h3>Canva</h3>
+              <p>Posters, thumbnails, pitch decks, and editable Canva brand kits for daily use.</p>
+              <a class="pill-btn pill-btn--card" href="#contact" data-select-service="Canva">
+                Select Canva
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section id="projects" class="section" aria-labelledby="projects-heading">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <p class="eyebrow">Projects</p>
+            <h2 id="projects-heading" class="gradient-heading">Real work &amp; demos</h2>
+            <p class="section-intro">
+              Public repositories and live demos only. No invented clients, reviews, or stats.
+            </p>
+          </div>
+
+          <div class="cards-grid cards-grid--projects">
+            <article class="glass-card" data-reveal style="--reveal-delay: 0ms">
+              <span class="tag-badge">Public repo</span>
+              <h3>LegalEase</h3>
+              <p>
+                AI-powered legal document generator for contracts, leases, NDAs, and agreements with
+                browser editing and PDF/DOCX/TXT export.
+              </p>
+              <div class="card-btn-row">
+                <a
+                  class="pill-btn pill-btn--card"
+                  href="https://github.com/srikumar-jojo-dev/Legal_Ease_Doc"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View on GitHub
+                </a>
+              </div>
+            </article>
+
+            <article class="glass-card" data-reveal style="--reveal-delay: 60ms">
+              <span class="tag-badge">Public repo</span>
+              <h3>AirPad</h3>
+              <p>
+                Turns an Android phone into a wireless trackpad, keyboard, and media remote for
+                Windows over local Wi-Fi with no phone app install.
+              </p>
+              <div class="card-btn-row">
+                <a
+                  class="pill-btn pill-btn--card"
+                  href="https://github.com/srikumar-jojo-dev/stitch_airpad_wireless_trackpad"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View on GitHub
+                </a>
+              </div>
+            </article>
+
+            <article class="glass-card" data-reveal style="--reveal-delay: 120ms">
+              <span class="tag-badge tag-badge--demo">Demo</span>
+              <h3>Publish Test</h3>
+              <p>
+                Mobile-first static page verifying GitHub Pages publishing via the
+                <code>gh-pages</code> branch with an interactive button check.
+              </p>
+              <div class="card-btn-row">
+                <a
+                  class="pill-btn pill-btn--primary"
+                  href="https://srikumarm8248-droid.github.io/pages-test/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Live Demo
+                </a>
+                <a
+                  class="pill-btn"
+                  href="https://github.com/srikumarm8248-droid/pages-test"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Source
+                </a>
+              </div>
+            </article>
+
+            <article class="glass-card" data-reveal style="--reveal-delay: 180ms">
+              <span class="tag-badge tag-badge--demo">Demo</span>
+              <h3>Portfolio v1</h3>
+              <p>
+                Earlier multi-page dark navy &amp; amber portfolio with light theme toggle, service
+                preselection, and direct WhatsApp contact flow.
+              </p>
+              <div class="card-btn-row">
+                <a
+                  class="pill-btn pill-btn--primary"
+                  href="https://srikumarm8248-droid.github.io/portfolio/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Live Demo
+                </a>
+                <a
+                  class="pill-btn"
+                  href="https://github.com/srikumarm8248-droid/portfolio"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Source
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="section-head" data-reveal>
+            <p class="eyebrow">Contact</p>
+            <h2 id="contact-heading" class="gradient-heading">Start a conversation</h2>
+            <p class="section-intro">
+              Reach out directly or send your typed details straight into WhatsApp.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-links" data-reveal>
+              <a
+                id="link-whatsapp"
+                class="pill-link"
+                href="https://wa.me/918248128329?text=Hi%20Sri%20Kumar%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>WhatsApp</span>
+                <small>+91 82481 28329</small>
+              </a>
+              <a id="link-call" class="pill-link" href="tel:+918248128329">
+                <span>Call</span>
+                <small>+91 82481 28329</small>
+              </a>
+              <a id="link-email" class="pill-link" href="mailto:srikumarm161@gmail.com">
+                <span>Email</span>
+                <small>srikumarm161@gmail.com</small>
+              </a>
+              <a
+                id="link-github"
+                class="pill-link"
+                href="https://github.com/srikumar-jojo-dev"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>GitHub</span>
+                <small>github.com/srikumar-jojo-dev</small>
+              </a>
+            </div>
+
+            <form id="contact-form" class="contact-form glass-card" novalidate data-reveal style="--reveal-delay: 80ms">
+              <div class="form-field">
+                <label for="contact-name">Name <span aria-hidden="true">*</span></label>
+                <input
+                  id="contact-name"
+                  name="name"
+                  class="input"
+                  type="text"
+                  autocomplete="name"
+                  placeholder="Your name"
+                  aria-describedby="error-name"
+                  required
+                />
+                <p id="error-name" class="field-error" role="alert" hidden></p>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-email">Email <span aria-hidden="true">*</span></label>
+                <input
+                  id="contact-email"
+                  name="email"
+                  class="input"
+                  type="email"
+                  autocomplete="email"
+                  placeholder="you@example.com"
+                  aria-describedby="error-email"
+                  required
+                />
+                <p id="error-email" class="field-error" role="alert" hidden></p>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-service">Service <span aria-hidden="true">*</span></label>
+                <select
+                  id="contact-service"
+                  name="service"
+                  class="input"
+                  aria-describedby="error-service"
+                  required
+                >
+                  <option value="">Choose a service</option>
+                  <option value="Web design">Web design</option>
+                  <option value="AI development">AI development</option>
+                  <option value="Prompt engineering">Prompt engineering</option>
+                  <option value="Video editing">Video editing</option>
+                  <option value="Canva">Canva</option>
+                </select>
+                <p id="error-service" class="field-error" role="alert" hidden></p>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-message">Message <span aria-hidden="true">*</span></label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  class="input textarea"
+                  rows="4"
+                  placeholder="Tell me about your project and timeline."
+                  aria-describedby="error-message"
+                  required
+                ></textarea>
+                <p id="error-message" class="field-error" role="alert" hidden></p>
+              </div>
+
+              <div class="cta-group">
+                <button class="pill-btn pill-btn--primary" type="submit">Send via WhatsApp</button>
+                <button id="clear-form-btn" class="pill-btn" type="button">Clear</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-meta">
+          Sri Kumar M &middot; JOJO Digital &middot; Hosur &middot; &copy; <span id="year">2026</span>
+        </p>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+          <a href="mailto:srikumarm161@gmail.com">Email</a>
+          <a href="https://github.com/srikumar-jojo-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
