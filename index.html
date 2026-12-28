@@ -1,61 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#07101e" />
-  <title>Sri Kumar M — Web &amp; AI Developer | Founder of JOJO Digital</title>
-  <meta name="description" content="Sri Kumar M — BCA 2nd year student, Web & AI Developer, NSS Programme Officer, and Founder of JOJO Digital in Hosur, Tamil Nadu. View real projects, skills, and contact links." />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#050508">
+  <meta name="description" content="Sri Kumar M — Remote & freelance Web Developer, BCA 2nd year, Founder of JOJO Digital in Hosur. Web design, AI development, prompt engineering, video editing, and Canva.">
+  <meta property="og:title" content="Sri Kumar M — Portfolio">
+  <meta property="og:description" content="Web Developer & Founder of JOJO Digital, Hosur. Building clean websites and practical AI workflows.">
+  <meta property="og:type" content="website">
+  <title>Sri Kumar M — Portfolio</title>
 
-  <!-- Open Graph / Social Preview -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://srikumarm8248-droid.github.io/portfolio-v2/" />
-  <meta property="og:title" content="Sri Kumar M — Web &amp; AI Developer" />
-  <meta property="og:description" content="Web Developer & Founder of JOJO Digital, Hosur. Real GitHub projects, live demos, skills, and direct contact." />
-  <meta property="og:image" content="https://srikumarm8248-droid.github.io/portfolio-v2/assets/me.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Sri Kumar M — Web &amp; AI Developer" />
-  <meta name="twitter:description" content="Founder of JOJO Digital, Hosur. Building clean websites and practical AI workflows." />
-  <meta name="twitter:image" content="https://srikumarm8248-droid.github.io/portfolio-v2/assets/me.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23050508'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial Black,sans-serif' font-weight='900' font-size='26' fill='%23f4f6fb'%3ESK%3C/text%3E%3C/svg%3E">
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E3A5F'/%3E%3Crect x='3' y='3' width='58' height='58' rx='11' fill='none' stroke='%23D4AF37' stroke-width='2.5'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='sans-serif' font-weight='800' font-size='26' fill='%23D4AF37'%3ESK%3C/text%3E%3C/svg%3E" />
-
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
-
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-  <a href="#main-content" class="skip-link">Skip to main content</a>
+<body class="intro-active">
+  <!-- Ambient Background Layers -->
+  <div class="ambient-glow" aria-hidden="true"></div>
+  <div class="ambient-vignette" aria-hidden="true"></div>
 
-  <div class="ambient-glow ambient-glow-a" aria-hidden="true"></div>
-  <div class="ambient-glow ambient-glow-b" aria-hidden="true"></div>
+  <!-- Skip to Content -->
+  <a href="#about" class="sr-only skip-content-link">Skip to main content</a>
 
-  <!-- Header -->
+  <!-- Top Navigation (fades in 7.5s–8.5s) -->
   <header class="site-header" id="siteHeader">
     <div class="nav-inner">
-      <a href="#home" class="brand" aria-label="Sri Kumar M home">
-        <span class="brand-mark" aria-hidden="true">SK</span>
-        <span class="brand-text">Sri Kumar M</span>
+      <a href="#home" class="brand-mark" id="brandMark" aria-label="Sri Kumar M — Home">
+        <span class="brand-text">SK</span>
       </a>
 
-      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link" id="navHome">Home</a>
+        <a href="#about" class="nav-link" id="navAbout">About</a>
+        <a href="#services" class="nav-link" id="navServices">Services</a>
+        <a href="#projects" class="nav-link" id="navProjects">Projects</a>
+        <a href="#contact" class="nav-link nav-cta" id="navContact">Contact</a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+      >
         <span class="menu-line"></span>
         <span class="menu-line"></span>
       </button>
-
-      <nav class="desktop-nav" aria-label="Primary navigation">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#services">Services</a>
-        <a href="#contact" class="nav-cta">Contact</a>
-      </nav>
     </div>
   </header>
 
@@ -63,334 +59,349 @@
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
     <div class="drawer-backdrop" id="drawerBackdrop"></div>
     <nav class="drawer-panel" aria-label="Mobile navigation">
-      <button type="button" class="drawer-close" id="drawerClose" aria-label="Close navigation menu">&times;</button>
+      <button type="button" class="drawer-close" id="drawerClose" aria-label="Close menu">&times;</button>
       <div class="drawer-links">
-        <a href="#home" class="drawer-link">Home</a>
-        <a href="#about" class="drawer-link">About</a>
-        <a href="#skills" class="drawer-link">Skills</a>
-        <a href="#projects" class="drawer-link">Projects</a>
-        <a href="#services" class="drawer-link">Services</a>
-        <a href="#contact" class="drawer-link drawer-cta">Contact</a>
+        <a href="#home" class="drawer-link" id="drawerHome">Home</a>
+        <a href="#about" class="drawer-link" id="drawerAbout">About</a>
+        <a href="#services" class="drawer-link" id="drawerServices">Services</a>
+        <a href="#projects" class="drawer-link" id="drawerProjects">Projects</a>
+        <a href="#contact" class="drawer-link drawer-cta" id="drawerContact">Contact</a>
       </div>
       <div class="drawer-meta">
-        <p class="drawer-role">Sri Kumar M &middot; JOJO Digital</p>
-        <p class="drawer-loc">Hosur, Tamil Nadu &middot; Remote &amp; Freelance</p>
+        <p class="drawer-role">Sri Kumar M · JOJO Digital</p>
+        <p class="drawer-loc">Hosur · Remote &amp; Freelance</p>
       </div>
     </nav>
   </div>
 
-  <main id="main-content">
+  <!-- Skip Intro Pill (visible only while intro plays) -->
+  <button type="button" class="pill-btn skip-intro-btn" id="skipIntroBtn">
+    Skip Intro
+  </button>
 
-    <!-- HERO -->
-    <section class="hero" id="home" aria-labelledby="heroHeading">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">Web &amp; AI Developer &middot; Hosur, Tamil Nadu</p>
-          <h1 id="heroHeading">Sri Kumar&nbsp;<span class="gold-accent">M</span></h1>
-          <p class="hero-lead">
-            BCA 2nd-year student at M.G.R. College, NSS Programme Officer, and Founder of <strong>JOJO Digital</strong>. I build fast, responsive websites and practical AI-assisted workflows.
-          </p>
-          <div class="btn-group">
-            <a href="#projects" class="btn btn-gold" id="heroProjectsBtn">View Projects</a>
-            <a href="https://wa.me/918248128329?text=Hi%2C%20I%27m%20interested%20in%20your%20work%20and%20would%20like%20to%20work%20with%20you" target="_blank" rel="noopener noreferrer" class="btn btn-glass" id="heroWhatsAppBtn">WhatsApp Me</a>
-            <a href="https://srikumarm8248-droid.github.io/jojo-digital/" target="_blank" rel="noopener noreferrer" class="btn btn-subtle" id="heroStudioBtn">JOJO Digital &rarr;</a>
-          </div>
+  <main>
+    <!-- ================= HOME / HERO ================= -->
+    <section class="hero" id="home" aria-label="Introduction">
+      <!-- Particle Portrait Canvas (behind title) -->
+      <canvas id="portraitCanvas" class="portrait-canvas" aria-hidden="true"></canvas>
+
+      <!-- Subtle bottom gradient scrim for legible lower-third title -->
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <!-- Choreographed Intro Stage (0–7.5s) -->
+      <div class="intro-stage" id="introStage" aria-hidden="true">
+        <!-- 0–2s: Exclamation mark formation (dot drops & bounces, bar falls above) -->
+        <div class="excl-assembly" id="exclAssembly">
+          <span class="excl-bar" id="exclBar"></span>
+          <span class="excl-dot" id="exclDot"></span>
+          <span class="excl-ripple" id="exclRipple"></span>
         </div>
 
-        <figure class="hero-portrait">
-          <div class="portrait-frame glass">
-            <img src="assets/me.jpg" alt="Portrait of Sri Kumar M" width="765" height="1024" fetchpriority="high" />
-          </div>
-        </figure>
+        <!-- 2–7.5s: 9-slot 3D kinetic title ("SRI KUMAR" -> "PORTFOLIO") -->
+        <div class="kinetic-title-wrap" id="kineticTitleWrap">
+          <div class="kinetic-title" id="kineticTitle"></div>
+        </div>
+      </div>
+
+      <!-- Final Settled Lower-Third Hero Content (fades in 6.5s–7.5s) -->
+      <div class="hero-content" id="heroContent">
+        <h1 class="hero-static-title gradient-heading" id="heroStaticTitle">PORTFOLIO</h1>
+        <p class="hero-name" id="heroName">Sri Kumar M</p>
+        <p class="hero-role" id="heroRole">Web Developer · Founder of JOJO Digital · Hosur</p>
+        <div class="hero-actions" id="heroActions">
+          <a href="#contact" class="pill-btn pill-primary" id="heroContactBtn">Contact</a>
+          <a href="#projects" class="pill-btn pill-ghost" id="heroProjectsBtn">View Work</a>
+        </div>
+        <p class="hero-hint" id="heroHint">Move or touch portrait to scatter particles</p>
       </div>
     </section>
 
-    <!-- ABOUT -->
-    <section class="section section-tinted" id="about" aria-labelledby="aboutHeading">
-      <div class="container reveal">
-        <p class="eyebrow">About</p>
-        <h2 id="aboutHeading">Building with clarity and code.</h2>
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about" aria-labelledby="aboutHeading">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">About</p>
+          <h2 class="section-title gradient-heading" id="aboutHeading">Building with clarity and code.</h2>
+        </div>
 
         <div class="about-grid">
-          <div class="about-copy">
-            <p>
-              I'm a remote and freelance Web Developer based in <strong>Hosur, Tamil Nadu</strong>, currently studying in my <strong>2nd year of BCA</strong> at M.G.R. College (Periyar University, Salem).
+          <figure class="about-portrait reveal">
+            <div class="portrait-frame">
+              <img
+                src="assets/me.jpg"
+                alt="Portrait of Sri Kumar M"
+                width="765"
+                height="1024"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+          </figure>
+
+          <div class="about-copy reveal">
+            <p class="about-lead">
+              I'm <strong>Sri Kumar M</strong>, a remote and freelance Web Developer based in <strong>Hosur</strong>, currently in my <strong>2nd year of BCA</strong>.
             </p>
-            <p>
-              Alongside college, I run <strong>JOJO Digital</strong> &mdash; helping individuals and local businesses launch clean websites, AI-assisted tools, prompt systems, video edits, and Canva creatives.
+            <p class="about-body">
+              I run <strong>JOJO Digital</strong>, where I help individuals and small businesses build fast, clean websites and practical AI-assisted workflows—from layout design and prompt systems to video edits and Canva creatives.
             </p>
-            <p>
-              As an <strong>NSS Programme Officer</strong>, I also design practical digital workflows for campus volunteer registration and coordination. Outside code, I enjoy pencil drawing and pencil carving.
+            <p class="about-body">
+              My focus is honest execution: responsive pages that load quickly on everyday phones, clear communication over WhatsApp or email, and code that stays simple to maintain.
             </p>
+
+            <div class="fact-list" role="list">
+              <div class="fact-item" role="listitem">
+                <span class="fact-label">Role</span>
+                <span class="fact-value">Web Developer (Remote / Freelance)</span>
+              </div>
+              <div class="fact-item" role="listitem">
+                <span class="fact-label">Education</span>
+                <span class="fact-value">BCA — 2nd Year</span>
+              </div>
+              <div class="fact-item" role="listitem">
+                <span class="fact-label">Studio</span>
+                <span class="fact-value">Founder, JOJO Digital</span>
+              </div>
+              <div class="fact-item" role="listitem">
+                <span class="fact-label">Location</span>
+                <span class="fact-value">Hosur, Tamil Nadu</span>
+              </div>
+            </div>
+
+            <div class="about-actions">
+              <a href="#services" class="pill-btn pill-primary" id="aboutServicesBtn">Explore Services</a>
+              <a href="https://github.com/srikumar-jojo-dev" target="_blank" rel="noopener noreferrer" class="pill-btn pill-ghost" id="aboutGithubBtn">GitHub Profile</a>
+            </div>
           </div>
-
-          <dl class="glass fact-panel">
-            <div class="fact-row">
-              <dt>Role</dt>
-              <dd>Web &amp; AI Developer</dd>
-            </div>
-            <div class="fact-row">
-              <dt>Education</dt>
-              <dd>BCA &mdash; 2nd Year</dd>
-            </div>
-            <div class="fact-row">
-              <dt>College</dt>
-              <dd>M.G.R. College, Hosur</dd>
-            </div>
-            <div class="fact-row">
-              <dt>Studio</dt>
-              <dd>Founder, JOJO Digital</dd>
-            </div>
-            <div class="fact-row">
-              <dt>Campus Role</dt>
-              <dd>NSS Programme Officer</dd>
-            </div>
-            <div class="fact-row">
-              <dt>Languages</dt>
-              <dd>English &middot; Tamil &middot; Hindi</dd>
-            </div>
-            <div class="fact-row">
-              <dt>HP LIFE Certs</dt>
-              <dd>AI &middot; Cybersecurity &middot; Data Science</dd>
-            </div>
-          </dl>
         </div>
       </div>
     </section>
 
-    <!-- SKILLS -->
-    <section class="section" id="skills" aria-labelledby="skillsHeading">
-      <div class="container reveal">
-        <p class="eyebrow">Toolkit</p>
-        <h2 id="skillsHeading">Skills &amp; Technologies</h2>
-        <p class="subtitle">The tools and languages I actually build with.</p>
-
-        <div class="grid-2 skills-grid">
-          <article class="glass card skill-group">
-            <h3>Web &amp; Frontend</h3>
-            <ul class="chip-list">
-              <li>HTML5</li>
-              <li>CSS3</li>
-              <li>JavaScript</li>
-              <li>Responsive UI</li>
-              <li>GitHub Pages</li>
-            </ul>
-          </article>
-
-          <article class="glass card skill-group">
-            <h3>AI &amp; Backend</h3>
-            <ul class="chip-list">
-              <li>Python</li>
-              <li>FastAPI</li>
-              <li>Flask</li>
-              <li>Streamlit</li>
-              <li>Prompt Engineering</li>
-              <li>Google Gemini</li>
-            </ul>
-          </article>
-
-          <article class="glass card skill-group">
-            <h3>Tools &amp; Mobile</h3>
-            <ul class="chip-list">
-              <li>Git &amp; GitHub</li>
-              <li>VS Code</li>
-              <li>Figma</li>
-              <li>React Native (Expo)</li>
-              <li>Google Apps Script</li>
-              <li>Linux</li>
-            </ul>
-          </article>
-
-          <article class="glass card skill-group">
-            <h3>Creative &amp; Operations</h3>
-            <ul class="chip-list">
-              <li>Canva Design</li>
-              <li>Video Editing</li>
-              <li>Pencil Drawing &amp; Carving</li>
-              <li>NSS Volunteer Ops</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section class="section section-tinted" id="projects" aria-labelledby="projectsHeading">
-      <div class="container reveal">
-        <p class="eyebrow">Work</p>
-        <h2 id="projectsHeading">Real Projects &amp; Demos</h2>
-        <p class="subtitle">Live links and GitHub repositories. Concept sites are clearly labeled as <strong>Demo</strong> &mdash; not client work.</p>
-
-        <div class="grid-2 projects-grid">
-          <article class="glass card project-card">
-            <div class="project-meta">
-              <span class="badge badge-real">Real Project</span>
-              <span class="project-stack">Python &middot; FastAPI &middot; Streamlit &middot; Gemini</span>
-            </div>
-            <h3>LegalEase</h3>
-            <p>AI-powered legal document generator supporting employment, lease, NDA, freelance, partnership, and loan agreements in English, Tamil, and Hindi with PDF, DOCX, and TXT export.</p>
-            <div class="project-actions">
-              <a href="https://github.com/srikumar-jojo-dev/Legal_Ease_Doc" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-gold" id="projLegalEase">View on GitHub</a>
-            </div>
-          </article>
-
-          <article class="glass card project-card">
-            <div class="project-meta">
-              <span class="badge badge-real">Real Project</span>
-              <span class="project-stack">Python &middot; aiohttp &middot; WebSocket</span>
-            </div>
-            <h3>AirPad Wireless Trackpad</h3>
-            <p>Turns an Android phone into a wireless mouse, keyboard, and media remote for a Windows laptop over local Wi-Fi or hotspot &mdash; no phone app required.</p>
-            <div class="project-actions">
-              <a href="https://github.com/srikumar-jojo-dev/stitch_airpad_wireless_trackpad" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-gold" id="projAirPad">View on GitHub</a>
-            </div>
-          </article>
-
-          <article class="glass card project-card">
-            <div class="project-meta">
-              <span class="badge badge-real">Live Site</span>
-              <span class="project-stack">HTML &middot; CSS &middot; JavaScript</span>
-            </div>
-            <h3>JOJO Digital Studio</h3>
-            <p>Official freelance studio website with services, clear package pricing (₹2,000 / ₹5,000 / ₹10,000), FAQ, and WhatsApp enquiry workflow.</p>
-            <div class="project-actions">
-              <a href="https://srikumarm8248-droid.github.io/jojo-digital/" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-gold" id="projJojoLive">Open Live Site</a>
-              <a href="https://github.com/srikumarm8248-droid/jojo-digital" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-glass">GitHub</a>
-            </div>
-          </article>
-
-          <article class="glass card project-card">
-            <div class="project-meta">
-              <span class="badge badge-real">Live System</span>
-              <span class="project-stack">GitHub Pages &middot; Google Apps Script</span>
-            </div>
-            <h3>NSS Volunteer Registration</h3>
-            <p>Zero-cost volunteer registration and digital ID card workflow built for M.G.R. College NSS unit (blank registration form &mdash; no student data displayed).</p>
-            <div class="project-actions">
-              <a href="https://starksk360.github.io/NSS-Volunteer-Registration/" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-gold" id="projNssLive">Open Form</a>
-              <a href="https://github.com/starksk360/NSS-Volunteer-Registration" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-glass">GitHub</a>
-            </div>
-          </article>
-
-          <article class="glass card project-card">
-            <div class="project-meta">
-              <span class="badge badge-real">Live Tool</span>
-              <span class="project-stack">Web App &middot; GitHub Pages</span>
-            </div>
-            <h3>JOJO Resume Builder</h3>
-            <p>Browser-based resume builder deployed on GitHub Pages for creating clean, structured resumes.</p>
-            <div class="project-actions">
-              <a href="https://starksk360.github.io/JOJO-Resume-Builder/" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-glass" id="projResumeLive">Open Live Tool</a>
-            </div>
-          </article>
-
-          <article class="glass card project-card">
-            <div class="project-meta">
-              <span class="badge badge-demo">Demo</span>
-              <span class="project-stack">Single-page Concept</span>
-            </div>
-            <h3>Ketone Fitness Gym</h3>
-            <p>Gym website concept demonstrating mobile-first layout, visual hierarchy, and call-to-action sections. Not client work.</p>
-            <div class="project-actions">
-              <a href="https://starksk360.github.io/ketone-fitness-gym/" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-glass" id="projKetone">Open Live Demo</a>
-            </div>
-          </article>
-
-          <article class="glass card project-card">
-            <div class="project-meta">
-              <span class="badge badge-demo">Demo</span>
-              <span class="project-stack">Single-page Concept</span>
-            </div>
-            <h3>Hammer Fitness</h3>
-            <p>Concept website for a fitness centre in Mookondapalli, Hosur. Clearly labeled as a demo, not client work.</p>
-            <div class="project-actions">
-              <a href="https://starksk360.github.io/hammer-fitness/" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-glass" id="projHammer">Open Live Demo</a>
-            </div>
-          </article>
-
-          <article class="glass card project-card">
-            <div class="project-meta">
-              <span class="badge badge-demo">Demo</span>
-              <span class="project-stack">Concept &middot; Tamil + English</span>
-            </div>
-            <h3>DDC Polur Diagnostic Centre</h3>
-            <p>Diagnostic-centre concept website featuring Tamil-language content and structured service layout. Not client work.</p>
-            <div class="project-actions">
-              <a href="https://starksk360.github.io/-DDC-Polur-Diagnostic-Centre/" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-glass" id="projDdc">Open Live Demo</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- SERVICES -->
+    <!-- ================= SERVICES ================= -->
     <section class="section" id="services" aria-labelledby="servicesHeading">
-      <div class="container reveal">
-        <p class="eyebrow">Services</p>
-        <h2 id="servicesHeading">What I offer</h2>
-        <p class="subtitle">Available for freelance and remote projects. See <a class="inline-link" href="https://srikumarm8248-droid.github.io/jojo-digital/#pricing" target="_blank" rel="noopener noreferrer">JOJO Digital</a> for website packages.</p>
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">Services</p>
+          <h2 class="section-title gradient-heading" id="servicesHeading">What I can help you build.</h2>
+          <p class="section-sub">Select any service to jump to Contact with it preselected.</p>
+        </div>
 
-        <div class="grid-3">
-          <article class="glass card">
-            <h3>Web Design</h3>
-            <p>Responsive, mobile-first websites in clean HTML, CSS, and JavaScript.</p>
-            <button type="button" class="btn btn-small btn-glass service-cta" data-service="Web Design">Enquire</button>
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <span class="service-index">01</span>
+            <h3 class="service-title">Web Design</h3>
+            <p class="service-desc">Responsive, mobile-first websites crafted with clean HTML, CSS, and JavaScript—built to look sharp on phones and desktops alike.</p>
+            <button type="button" class="pill-btn service-cta" id="serviceWebDesign" data-service="Web Design">
+              Inquire about Web Design
+            </button>
           </article>
-          <article class="glass card">
-            <h3>AI Development</h3>
-            <p>Practical AI tools, document generators, and automation scripts.</p>
-            <button type="button" class="btn btn-small btn-glass service-cta" data-service="AI Development">Enquire</button>
+
+          <article class="service-card reveal">
+            <span class="service-index">02</span>
+            <h3 class="service-title">AI Development</h3>
+            <p class="service-desc">Practical AI-powered tools, document generators, and automation scripts tailored to save time on repetitive tasks.</p>
+            <button type="button" class="pill-btn service-cta" id="serviceAiDev" data-service="AI Development">
+              Inquire about AI Development
+            </button>
           </article>
-          <article class="glass card">
-            <h3>Prompt Engineering</h3>
-            <p>Structured, repeatable prompts for consistent AI outputs.</p>
-            <button type="button" class="btn btn-small btn-glass service-cta" data-service="Prompt Engineering">Enquire</button>
+
+          <article class="service-card reveal">
+            <span class="service-index">03</span>
+            <h3 class="service-title">Prompt Engineering</h3>
+            <p class="service-desc">Structured, reliable prompts and multi-step instructions designed for consistent outputs across modern AI models.</p>
+            <button type="button" class="pill-btn service-cta" id="servicePrompt" data-service="Prompt Engineering">
+              Inquire about Prompt Engineering
+            </button>
           </article>
-          <article class="glass card">
-            <h3>Video Editing</h3>
-            <p>Clean cuts, pacing, and polish for reels and short promos.</p>
-            <button type="button" class="btn btn-small btn-glass service-cta" data-service="Video Editing">Enquire</button>
+
+          <article class="service-card reveal">
+            <span class="service-index">04</span>
+            <h3 class="service-title">Video Editing</h3>
+            <p class="service-desc">Clean cuts, pacing, captions, and visual polish for reels, short promos, and social media video content.</p>
+            <button type="button" class="pill-btn service-cta" id="serviceVideo" data-service="Video Editing">
+              Inquire about Video Editing
+            </button>
           </article>
-          <article class="glass card">
-            <h3>Canva</h3>
-            <p>Posters, carousels, presentations, and editable templates.</p>
-            <button type="button" class="btn btn-small btn-glass service-cta" data-service="Canva">Enquire</button>
+
+          <article class="service-card reveal">
+            <span class="service-index">05</span>
+            <h3 class="service-title">Canva</h3>
+            <p class="service-desc">Consistent posters, carousels, thumbnails, presentations, and ready-to-edit templates for your brand.</p>
+            <button type="button" class="pill-btn service-cta" id="serviceCanva" data-service="Canva">
+              Inquire about Canva
+            </button>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section class="section section-tinted" id="contact" aria-labelledby="contactHeading">
-      <div class="container reveal">
-        <p class="eyebrow">Contact</p>
-        <h2 id="contactHeading">Start a conversation.</h2>
-        <p class="subtitle">Reach out directly via WhatsApp or email, or send a quick project brief below.</p>
+    <!-- ================= PROJECTS ================= -->
+    <section class="section" id="projects" aria-labelledby="projectsHeading">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">Projects</p>
+          <h2 class="section-title gradient-heading" id="projectsHeading">Selected work &amp; demos.</h2>
+          <p class="section-sub">Real GitHub repositories listed alongside clearly labeled concept demos.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-badge badge-real">Real Project</span>
+              <span class="project-stack">Python · FastAPI · Streamlit · Gemini</span>
+            </div>
+            <h3 class="project-title">LegalEase</h3>
+            <p class="project-desc">AI-powered legal document generator supporting employment, lease, NDA, freelance, partnership, and loan agreements. Generates editable drafts in English, Tamil, and Hindi with PDF, DOCX, and TXT export.</p>
+            <div class="project-actions">
+              <a
+                href="https://github.com/srikumar-jojo-dev/Legal_Ease_Doc"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="pill-btn pill-primary"
+                id="projectLegalEase"
+              >
+                View on GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-badge badge-real">Real Project</span>
+              <span class="project-stack">Python · HTML · Local Wi-Fi</span>
+            </div>
+            <h3 class="project-title">AirPad Wireless Trackpad</h3>
+            <p class="project-desc">Turns an Android phone into a wireless mouse, keyboard, and media remote for a Windows laptop over local Wi-Fi or hotspot—no phone app required, just open the local URL in Chrome.</p>
+            <div class="project-actions">
+              <a
+                href="https://github.com/srikumar-jojo-dev/stitch_airpad_wireless_trackpad"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="pill-btn pill-primary"
+                id="projectAirPad"
+              >
+                View on GitHub
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card project-demo reveal">
+            <div class="project-top">
+              <span class="project-badge badge-demo">Demo</span>
+              <span class="project-stack">HTML · CSS · JS · Canvas</span>
+            </div>
+            <h3 class="project-title">JOJO Digital Studio Concept</h3>
+            <p class="project-desc">Interactive monochrome landing concept exploring mobile-first pacing, kinetic typography, and lightweight canvas motion—demonstrated on this portfolio site.</p>
+            <div class="project-actions">
+              <button
+                type="button"
+                class="pill-btn pill-ghost"
+                id="projectDemoStudio"
+                data-service="Web Design"
+              >
+                Request Similar Design
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card project-demo reveal">
+            <div class="project-top">
+              <span class="project-badge badge-demo">Demo</span>
+              <span class="project-stack">Prompt Systems · Workflow Design</span>
+            </div>
+            <h3 class="project-title">Structured Prompt Blueprint</h3>
+            <p class="project-desc">Example prompt-engineering layout showing role framing, input guards, output schemas, and review checklists for repeatable AI tasks.</p>
+            <div class="project-actions">
+              <button
+                type="button"
+                class="pill-btn pill-ghost"
+                id="projectDemoPrompt"
+                data-service="Prompt Engineering"
+              >
+                Discuss Prompt Workflow
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section section-contact" id="contact" aria-labelledby="contactHeading">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">Contact</p>
+          <h2 class="section-title gradient-heading" id="contactHeading">Start a conversation.</h2>
+          <p class="section-sub">Reach out directly or send your project details straight to WhatsApp.</p>
+        </div>
 
         <div class="contact-grid">
-          <div class="contact-direct">
+          <div class="contact-direct reveal">
+            <p class="direct-label">Direct Links</p>
             <div class="direct-buttons">
-              <a href="https://wa.me/918248128329?text=Hi%2C%20I%27m%20interested%20in%20your%20work%20and%20would%20like%20to%20work%20with%20you" target="_blank" rel="noopener noreferrer" class="btn btn-gold" id="contactWhatsApp">WhatsApp &middot; +91 82481 28329</a>
-              <a href="mailto:srikumarm161@gmail.com?subject=Project%20Enquiry&body=Hi%2C%20I%27m%20interested%20in%20your%20work%20and%20would%20like%20to%20work%20with%20you" class="btn btn-glass" id="contactEmail">Email &middot; srikumarm161@gmail.com</a>
-              <a href="tel:+918248128329" class="btn btn-glass" id="contactCall">Call &middot; +91 82481 28329</a>
-              <a href="https://github.com/srikumarm8248-droid" target="_blank" rel="noopener noreferrer" class="btn btn-glass" id="contactGithub">GitHub &middot; srikumarm8248-droid</a>
-              <a href="https://linkedin.com/in/srikumarm161" target="_blank" rel="noopener noreferrer" class="btn btn-glass" id="contactLinkedin">LinkedIn</a>
-              <a href="https://fiverr.com/srikumarm161" target="_blank" rel="noopener noreferrer" class="btn btn-glass" id="contactFiverr">Fiverr</a>
+              <a
+                href="https://wa.me/918248128329"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="pill-btn contact-pill"
+                id="contactWhatsApp"
+              >
+                WhatsApp · +91 82481 28329
+              </a>
+              <a
+                href="tel:+918248128329"
+                class="pill-btn contact-pill"
+                id="contactCall"
+              >
+                Call · +91 82481 28329
+              </a>
+              <a
+                href="mailto:srikumarm161@gmail.com"
+                class="pill-btn contact-pill"
+                id="contactEmail"
+              >
+                Email · srikumarm161@gmail.com
+              </a>
+              <a
+                href="https://github.com/srikumar-jojo-dev"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="pill-btn contact-pill"
+                id="contactGithub"
+              >
+                GitHub · srikumar-jojo-dev
+              </a>
             </div>
+            <p class="direct-note">
+              Available for remote and freelance work from Hosur. Submitting the form opens WhatsApp in this same tab with your message ready to send.
+            </p>
           </div>
 
-          <form class="glass contact-form" id="contactForm" novalidate>
-            <div class="field">
-              <label for="senderName">Your Name <span aria-hidden="true">*</span></label>
-              <input type="text" id="senderName" name="name" autocomplete="name" placeholder="Enter your name" required />
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-field">
+              <label for="senderName">Your Name</label>
+              <input
+                type="text"
+                id="senderName"
+                name="name"
+                autocomplete="name"
+                placeholder="Enter your name"
+                required
+              >
             </div>
 
-            <div class="field">
-              <label for="senderEmail">Email or Phone (Optional)</label>
-              <input type="text" id="senderEmail" name="contact" autocomplete="email" placeholder="you@example.com or phone number" />
+            <div class="form-field">
+              <label for="senderEmail">Email or Phone <span class="optional-tag">(optional)</span></label>
+              <input
+                type="text"
+                id="senderEmail"
+                name="contact"
+                autocomplete="email"
+                placeholder="you@example.com or phone number"
+              >
             </div>
 
-            <div class="field">
+            <div class="form-field">
               <label for="serviceSelect">Service Needed</label>
               <select id="serviceSelect" name="service">
                 <option value="Web Design">Web Design</option>
@@ -402,32 +413,40 @@
               </select>
             </div>
 
-            <div class="field">
-              <label for="senderMessage">Project Details <span aria-hidden="true">*</span></label>
-              <textarea id="senderMessage" name="message" rows="4" placeholder="Briefly describe what you need..." required></textarea>
+            <div class="form-field">
+              <label for="senderMessage">Project Details</label>
+              <textarea
+                id="senderMessage"
+                name="message"
+                rows="4"
+                placeholder="Briefly describe what you need..."
+                required
+              ></textarea>
             </div>
 
-            <p class="form-error" id="formError" role="alert"></p>
-            <button type="submit" class="btn btn-gold" id="formSubmitBtn">Send via WhatsApp</button>
             <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+
+            <button type="submit" class="pill-btn pill-primary form-submit" id="formSubmitBtn">
+              Send via WhatsApp
+            </button>
           </form>
         </div>
       </div>
     </section>
-
   </main>
 
+  <!-- Footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>&copy; <span id="currentYear">2026</span> Sri Kumar M &middot; JOJO Digital &middot; Hosur, Tamil Nadu</p>
+      <p class="footer-copy">© <span id="currentYear">2026</span> Sri Kumar M · JOJO Digital · Hosur</p>
       <div class="footer-links">
-        <a href="#home">Back to Top</a>
-        <a href="https://srikumarm8248-droid.github.io/jojo-digital/" target="_blank" rel="noopener noreferrer">JOJO Digital</a>
-        <a href="https://github.com/srikumarm8248-droid" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#home" class="footer-link" id="footerTop">Back to Top</a>
+        <button type="button" class="footer-link footer-replay" id="replayIntroBtn">Replay Intro</button>
       </div>
     </div>
   </footer>
 
+  <script src="particles.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
